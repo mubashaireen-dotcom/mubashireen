@@ -1,0 +1,6 @@
+{
+  "name": "Grain Guard",
+  "description": "AI-Powered Early Detection of Grain Spoilage — Cinematic Hackathon Innovation Film & Interactive System Showcase for IIT Bombay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
